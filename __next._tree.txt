@@ -1,5 +1,5 @@
-:HL["/dashboard/_next/static/chunks/1qgo77yetuio0.css","style"]
+:HL["/dashboard/_next/static/chunks/1aj0sbepu6sp4.css","style"]
 :HL["/dashboard/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
-0:{"b":"1SgmvR6sqyU40YEBpqe-j","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mM-vqjtfu5IA5zxbTHs-d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
